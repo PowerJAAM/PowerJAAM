@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 72">
+  <g fill="none" stroke="#75aaff" stroke-linecap="round" stroke-linejoin="round" stroke-width="4">
+    <path d="M10 39h13l8-24 13 43 10-29 7 10h13"/>
+    <rect x="2" y="3" width="70" height="66" rx="16" stroke="#75aaff" stroke-width="3"/>
+  </g>
+  <text x="84" y="34" fill="#fff" font-family="Arial, sans-serif" font-size="21" font-weight="800" letter-spacing="1">POWER</text>
+  <text x="84" y="58" fill="#75aaff" font-family="Arial, sans-serif" font-size="21" font-weight="800" letter-spacing="1">JAAM</text>
+</svg>

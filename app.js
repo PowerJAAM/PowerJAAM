@@ -387,6 +387,12 @@
         mobileDrawer.querySelectorAll('a').forEach(link => {
             link.addEventListener('click', () => setMenuOpen(false));
         });
+        window.addEventListener('keydown', event => {
+            if (event.key === 'Escape' && !mobileDrawer.hidden) setMenuOpen(false);
+        });
+        window.addEventListener('resize', () => {
+            if (window.innerWidth > 820 && !mobileDrawer.hidden) setMenuOpen(false);
+        });
     }
 
     // =========================================================================
